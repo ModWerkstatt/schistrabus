@@ -72,7 +72,7 @@ return {
 		transportVehicle = {
 			carrier = "ROAD",
 			engineTransportModes = { },
-			transportModes = { },
+			transportModes = { "BUS", },
             filterTags = { },
 		},
 	},

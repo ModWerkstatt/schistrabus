@@ -1606,6 +1606,7 @@ return {
 			transportVehicle = { 
 				arrivalDelay = 5000,
 				carrier = "RAIL",
+				comfortFactor = 0.4,
 				compartments = {
 					{ 
 						loadConfigs = {

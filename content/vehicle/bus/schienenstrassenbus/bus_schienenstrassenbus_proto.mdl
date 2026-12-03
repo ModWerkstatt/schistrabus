@@ -1113,6 +1113,7 @@ return {
 			},
 			transportVehicle = { 
 				carrier = "ROAD",
+				comfortFactor = 0.4,
 				compartments = {
 					{ 
 						loadConfigs = {
